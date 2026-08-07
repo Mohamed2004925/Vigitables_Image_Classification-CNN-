@@ -1,0 +1,13 @@
+# Python environments and generated files
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Local diagnostics
+temp_model_test.py
+
+# Streamlit and editor settings
+.streamlit/secrets.toml
+.vscode/
+.idea/
